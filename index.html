@@ -767,6 +767,9 @@ footer{flex-wrap:wrap}
 @media(max-width:470px){.coverActions{display:grid;max-width:355px;margin:auto;gap:9px}#landing .cta{width:100%}}
 @media(prefers-reduced-motion:reduce){#landing .feat:hover,#landing .cta:hover{transform:none}}
 
+.subject select.basicMark{padding-left:9px;padding-right:24px;background-position:calc(100% - 5px) center;font-weight:700;font-size:1rem}
+.basicNote{grid-column:1/-1;color:var(--mt);font-size:.875rem;line-height:1.45;margin:-2px 0 3px;padding-left:10px;border-left:2px solid var(--ac)}
+.basicNote a{color:var(--ac);text-underline-offset:2px}
 </style>
 </head>
 <body><svg style="position:absolute;width:0;height:0" aria-hidden="true"><defs><path id="i-map" d="M3 5l6-3 6 3 6-3v17l-6 3-6-3-6 3z M9 2v17 M15 5v17"/><path id="i-bookmark" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-4.6L5 21z"/><path id="i-compare" d="M3 12v8h4v-8z M10 4v16h4V4z M17 8v12h4V8z"/><path id="i-route" d="M8 6a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zM21 18a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zM8 6h9.5a3 3 0 0 1 0 6h-11a3 3 0 0 0 0 6H16"/><path id="i-help" d="M21.5 12a9.5 9.5 0 11-19 0 9.5 9.5 0 0119 0z M9.3 9a2.8 2.6 0 1 1 4.2 2.3Q12 12 12 13.5 M12 16.7v.2"/><path id="i-moon" d="M21 14A9.1 9.1 0 1110 3a8 8 0 0011 11Z"/><path id="i-sun" d="M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0 M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/><path id="i-calendar" d="M3 7q0-2 2-2h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2z M7 3v4m10-4v4M3 10h18"/><path id="i-reset" d="M3.3 10a9 9 0 1 1 1 7M3 4v6h6"/><path id="i-plus" d="M5 12h14M12 5v14"/><path id="i-minus" d="M5 12h14"/><path id="i-medal" d="M18.5 9A6.5 6.5 0 115.5 9a6.5 6.5 0 0113 0z M8 14l-1.2 7.7L12 19l5.2 2.7L16 14"/><path id="i-down" d="M6 9l6 6 6-6"/><path id="i-spark" d="M21.5 12a9.5 9.5 0 11-19 0 9.5 9.5 0 0119 0z M10 8l6 4-6 4z"/><path id="i-search" d="M17.5 10.5a7 7 0 11-14 0 7 7 0 0114 0z M16 16l5 5"/><path id="i-sliders" d="M2.5 7h3m5 0h11m-19 10h11m5 0h3 M10.5 7a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0 M18.5 17a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0"/><path id="i-list" d="M8.5 5.5H21M8.5 12H21M8.5 18.5H21 M3 5.5h.8M3 12h.8M3 18.5h.8"/><path id="i-expand" d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/><path id="i-shrink" d="M9 3v6H3m18 0h-6V3m0 18v-6h6M3 15h6v6"/><path id="i-target" d="M20 12a8 8 0 11-16 0 8 8 0 0116 0zM12 2v4m0 12v4M2 12h4m12 0h4 M14 12a2 2 0 11-4 0 2 2 0 014 0"/><path id="i-info" d="M21.5 12a9.5 9.5 0 11-19 0 9.5 9.5 0 0119 0z M12 11v5m0-9v.3"/><path id="i-share" d="M15.5 5a2.8 2.8 0 105.6 0 2.8 2.8 0 10-5.6 0 M15.5 19a2.8 2.8 0 105.6 0 2.8 2.8 0 10-5.6 0 M3 12a2.8 2.8 0 105.6 0 2.8 2.8 0 10-5.6 0 M8 10.8l8-4.5M8 13.2l8 4.5"/><path id="i-download" d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/><path id="i-close" d="M6 6l12 12M6 18 18 6"/><path id="i-school" d="M2 8l10-5 10 5-10 5z M6 10v6q6 5 12 0v-6 M22 8v8"/><path id="i-pin" d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0zM15 10a3 3 0 11-6 0 3 3 0 016 0z"/><path id="i-check" d="M4 12l5 5L20 6"/><path id="i-link" d="M9 14a5 5 0 007 .3l4-4a5 5 0 00-7-7L11 5M15 10a5 5 0 00-7-.3l-4 4a5 5 0 007 7L13 19"/></defs></svg>
@@ -800,8 +803,8 @@ footer{flex-wrap:wrap}
     <h2 tabindex="-1" id="howTitle">Как это работает</h2>
     <p>Четыре шага от результатов ЕГЭ до списка вузов</p>
     <ol class="steps">
-      <li><b>Выберите предметы</b>Укажите хотя бы три экзамена ЕГЭ.</li>
-      <li><b>Введите баллы</b>Добавьте от 0 до 100 за экзамен и укажите достижения. Сумма появится сразу.</li>
+      <li><b>Выберите предметы</b>Выберите минимум три ЕГЭ для поступления.</li>
+      <li><b>Введите баллы</b>Введите результаты ЕГЭ и укажите достижения. Оценка по базовой математике в сумму не входит.</li>
       <li><b>Найдите программы</b>Выберите год и форму оплаты. Уточните направление в фильтрах.</li>
       <li><b>Проверьте результат</b>Откройте вуз на карте или в списке. Под баллом нажмите «Источник» или «Оценка».</li>
     </ol>
@@ -834,7 +837,7 @@ footer{flex-wrap:wrap}
   <div class="workspace">
     <aside id="calc" aria-label="Калькулятор баллов ЕГЭ">
       <div class="spread"><h2>Мои баллы ЕГЭ</h2><button class="soft" id="reset"><svg class="icon reset" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-reset"/></svg>Сбросить</button></div>
-      <p class="hint">Выберите минимум три предмета и введите баллы от 0 до 100.</p>
+      <p class="hint">Для подбора нужны три ЕГЭ по 100-балльной шкале.</p>
       <div id="subj"></div>
       <button id="addSubject"><svg class="icon plus" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-plus"/></svg>Добавить предмет</button>
       <details class="ach" id="achBox"><summary><svg class="icon medal" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-medal"/></svg><span>Индивидуальные достижения</span><b id="idv">+0</b><svg class="icon down" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-down"/></svg></summary>
@@ -949,14 +952,20 @@ const A={honor:['Аттестат с отличием',5],gto:['Знак ГТО'
 const KEY='flexmap-v3';
 const own=(o,k)=>Object.prototype.hasOwnProperty.call(o,k);
 const clamp=(v,max)=>Math.min(max,Math.max(0,Math.round(Number(v)||0)));
+// База хранится отдельно от конкурсных предметов S и баллов have.
+let basicGrade=null, restoredOrder=[];
+const validBasic=v=>['','2','3','4','5'].includes(v)?v:'';
 let fund="budget",year="2026",have={},pending=new Set(),sel=new Set(),ach={},manual=0,query='',sort='status',status='all',quality='all',cur=null,L=[];
 let toastT;function toast(msg){$('toast').textContent=msg;$('toast').classList.add('show');clearTimeout(toastT);toastT=setTimeout(()=>$('toast').classList.remove('show'),2500)}
-function restore(o){if(!o||typeof o!=='object')return;have={};for(const [k,v] of Object.entries(o.have||{}))if(own(S,k)&&typeof v==='number'&&Number.isFinite(v))have[k]=clamp(v,100);pending=new Set(Array.isArray(o.pending)?o.pending.filter(k=>own(S,k)&&!own(have,k)):[]);sel=new Set(Array.isArray(o.sel)?o.sel.filter(k=>own(F,k)):[]);ach={};for(const [k,v] of Object.entries(o.ach||{}))if(own(A,k)&&typeof v==='number'&&Number.isFinite(v))ach[k]=clamp(v,10);manual=clamp(o.manual??o.idp,10);query=typeof o.query==='string'?o.query.slice(0,150):'';sort=['status','places','margin','name','price'].includes(o.sort)?o.sort:'status';status=['all','ok','risk','no','cr','min','neutral'].includes(o.status)?o.status:'all';quality=['verified','known'].includes(o.quality)?o.quality:'all';fund=o.fund==='contract'?'contract':'budget';year=['2024','2025','2026'].includes(String(o.year))?String(o.year):'2026'}
-function parseHash(value=location.hash.slice(1)){const h=new URLSearchParams(value);if(!['v','h','f','d'].some(k=>h.has(k)))return false;if(h.has('v')&&h.get('v')!=='3')return false;const pairs=(v)=>Object.fromEntries((v||'').split(',').map(x=>x.split(':')).filter(x=>x.length===2&&x[1]!==''&&Number.isFinite(Number(x[1]))).map(([k,v])=>[k,Number(v)]));restore({have:pairs(h.get('h')),sel:(h.get('f')||'').split(','),pending:(h.get('p')||'').split(','),ach:pairs(h.get('a')),manual:h.get('d'),query:h.get('q'),sort:h.get('s'),status:h.get('t'),quality:h.get('k'),fund:h.get('mode'),year:h.get('year')});return true}
+function restore(o){if(!o||typeof o!=='object')return;
+ basicGrade=o.basicGrade==null?null:validBasic(o.basicGrade);
+ restoredOrder=Array.isArray(o.slots)?o.slots:[];
+ have={};for(const [k,v] of Object.entries(o.have||{}))if(own(S,k)&&typeof v==='number'&&Number.isFinite(v))have[k]=clamp(v,100);pending=new Set(Array.isArray(o.pending)?o.pending.filter(k=>own(S,k)&&!own(have,k)):[]);sel=new Set(Array.isArray(o.sel)?o.sel.filter(k=>own(F,k)):[]);ach={};for(const [k,v] of Object.entries(o.ach||{}))if(own(A,k)&&typeof v==='number'&&Number.isFinite(v))ach[k]=clamp(v,10);manual=clamp(o.manual??o.idp,10);query=typeof o.query==='string'?o.query.slice(0,150):'';sort=['status','places','margin','name','price'].includes(o.sort)?o.sort:'status';status=['all','ok','risk','no','cr','min','neutral'].includes(o.status)?o.status:'all';quality=['verified','known'].includes(o.quality)?o.quality:'all';fund=o.fund==='contract'?'contract':'budget';year=['2024','2025','2026'].includes(String(o.year))?String(o.year):'2026'}
+function parseHash(value=location.hash.slice(1)){const h=new URLSearchParams(value);if(!['v','h','f','d'].some(k=>h.has(k)))return false;if(h.has('v')&&h.get('v')!=='3')return false;const pairs=(v)=>Object.fromEntries((v||'').split(',').map(x=>x.split(':')).filter(x=>x.length===2&&x[1]!==''&&Number.isFinite(Number(x[1]))).map(([k,v])=>[k,Number(v)]));restore({basicGrade:h.get('mb'),slots:h.has('mb')?(h.get('order')||'').split(','):[],have:pairs(h.get('h')),sel:(h.get('f')||'').split(','),pending:(h.get('p')||'').split(','),ach:pairs(h.get('a')),manual:h.get('d'),query:h.get('q'),sort:h.get('s'),status:h.get('t'),quality:h.get('k'),fund:h.get('mode'),year:h.get('year')});return true}
 let shared=parseHash();if(!shared){try{restore(JSON.parse(localStorage.getItem(KEY)||localStorage.getItem('vuz-map-ege-v2')||'{}'))}catch(_){}}
-function state(){return {have,slots,pending:[...pending],sel:[...sel],ach,manual,query,sort,status,quality,fund,year}}
+function state(){return {have,basicGrade,slots:[...slots],pending:[...pending],sel:[...sel],ach,manual,query,sort,status,quality,fund,year}}
 function save(){if(study6)return;try{localStorage.setItem(KEY,JSON.stringify(state()))}catch(_){}}
-function stateHash(){const enc=o=>Object.entries(o).map(([k,v])=>k+':'+v).join(',');return '#'+new URLSearchParams({v:'3',h:enc(have),p:[...pending].join(','),f:[...sel].join(','),a:enc(ach),d:String(manual),q:query,s:sort,t:status,k:quality,mode:fund,year}).toString()}
+function stateHash(){const enc=o=>Object.entries(o).map(([k,v])=>k+':'+v).join(',');return '#'+new URLSearchParams({v:'3',...(basicGrade===null?{}:{mb:basicGrade,order:slots.join(',')}),h:enc(have),p:[...pending].join(','),f:[...sel].join(','),a:enc(ach),d:String(manual),q:query,s:sort,t:status,k:quality,mode:fund,year}).toString()}
 const bonus=()=>Math.min(10,manual+Object.values(ach).reduce((a,b)=>a+b,0));
 const active=()=>Object.keys(have).length>=3;
 const record=(p,mode=fund)=>p.data[year]?.[mode];
@@ -1379,12 +1388,18 @@ const egeSum=()=>Object.values(have).reduce((a,b)=>a+b,0);
 const total=()=>egeSum()+bonus();
 const kindLabel={actual:'Итог приёма',estimate:'Оценка',reference:'Условный ориентир',criterion:'Критерий договора',secondary:'Агрегатор'};
 const signed=n=>n>0?'+'+n:String(n).replace('-','−');
-const shortNames={...S,m:'Математика (проф.)'};
+const shortNames={r:S.r,m:'Математика (проф.)',mb:'Математика (база)',...Object.fromEntries(Object.entries(S).slice(2))};
+function nextSubject(){
+ const free=Object.keys(S).filter(k=>!slots.includes(k));
+ return free.find(k=>k!=='m'||!slots.includes('mb'))||free[0]||(!slots.includes('mb')?'mb':null);
+}
 let slots=[], listMode=false;
 function hydrateSlots(stored=[]){
  const selected=Object.keys(S).filter(k=>own(have,k)||pending.has(k));
- slots=[...new Set([...(Array.isArray(stored)?stored.filter(k=>own(S,k)):[]),...selected])];
- for(const k of Object.keys(S))if(slots.length<3&&!slots.includes(k))slots.push(k);
+ if(basicGrade!==null)selected.push('mb');
+ const order=stored?.length?stored:restoredOrder;
+ slots=[...new Set([...order.filter(k=>own(S,k)||(k==='mb'&&basicGrade!==null)),...selected])];
+ while(slots.length<3)slots.push(nextSubject());
 }
 function optionsFor(key){
  return Object.entries(shortNames).map(([k,name])=>`<option value="${k}" ${k===key?'selected':''}>${name}</option>`).join('');
@@ -1393,17 +1408,30 @@ function subjectRows(){
  $('subj').replaceChildren();
  slots.forEach((key,idx)=>{
   const row=document.createElement('div');row.className='subject';
-  row.innerHTML=`<select aria-label="Предмет ${idx+1}">${optionsFor(key)}</select><input id="score-${key}" aria-label="${S[key]}, баллы ЕГЭ" type="number" step="1" inputmode="numeric" min="0" max="100" placeholder="—" value="${have[key]??''}">${idx>=3?'<button aria-label="Убрать предмет" title="Убрать предмет"><svg class="icon close" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-close"/></svg></button>':''}`;
-  const sel=row.querySelector('select'),input=row.querySelector('input');
+  const isBasic=key==='mb';
+  const score=isBasic?`<select id="score-mb" class="basicMark" aria-label="Математика (база), оценка" aria-describedby="basicNote">${['','2','3','4','5'].map(v=>`<option value="${v}" ${v===basicGrade?'selected':''}>${v||'—'}</option>`).join('')}</select>`:`<input id="score-${key}" aria-label="${S[key]}, баллы ЕГЭ" type="number" step="1" inputmode="numeric" min="0" max="100" placeholder="—" value="${have[key]??''}">`;
+  row.innerHTML=`<select aria-label="Предмет ${idx+1}">${optionsFor(key)}</select>${score}${idx>=3?'<button aria-label="Убрать предмет" title="Убрать предмет"><svg class="icon close" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-close"/></svg></button>':''}`;
+  const sel=row.querySelector('select'),input=isBasic?row.querySelectorAll('select')[1]:row.querySelector('input');
+  if(isBasic){
+   const note=document.createElement('div');note.className='basicNote';note.id='basicNote';
+   note.innerHTML='Оценка за базу (2–5) нужна для аттестата. Она не входит в сумму для вуза и не заменяет профиль. <a href="https://mbh.nsuem.ru/entrance/faq.php?mode=2" target="_blank" rel="noopener noreferrer">Почему?</a>';
+   row.append(note);
+  }
+  const forget=()=>{if(isBasic)basicGrade=null;else{delete have[key];pending.delete(key)}};
   sel.onchange=()=>{
    const to=sel.value,other=slots.indexOf(to);
    if(other!==-1)slots[other]=key;
-   else {delete have[key];pending.delete(key);pending.add(to)}
+   else {forget();if(to==='mb')basicGrade='';else pending.add(to)}
    slots[idx]=to;subjectRows();refresh();$('score-'+to).focus();
   };
   if(idx>=3)row.querySelector('button').onclick=()=>{
-   delete have[key];pending.delete(key);slots.splice(idx,1);subjectRows();refresh();
+   forget();slots.splice(idx,1);subjectRows();refresh();
   };
+  if(isBasic){
+   input.onchange=()=>{basicGrade=validBasic(input.value);refresh()};
+   $('subj').append(row);
+   return;
+  }
   input.onkeydown=e=>{
    if(['e','E','-','+','.',','].includes(e.key))e.preventDefault();
    if(e.key==='Enter'){const empty=$('subj').querySelector('input:placeholder-shown');if(!active()&&empty)empty.focus();else $('find').click()}
@@ -1416,11 +1444,12 @@ function subjectRows(){
   input.onfocus=()=>input.select();
   $('subj').append(row);
  });
- $('addSubject').hidden=slots.length>=Object.keys(S).length;
+ $('addSubject').hidden=slots.length>=Object.keys(shortNames).length;
 }
 $('addSubject').onclick=()=>{
- const next=Object.keys(S).find(k=>!slots.includes(k));if(!next)return;
- pending.add(next);slots.push(next);subjectRows();refresh();
+ const next=nextSubject();if(!next)return;
+ if(next==='mb')basicGrade='';else pending.add(next);
+ slots.push(next);subjectRows();refresh();
  $('subj').lastElementChild.querySelector('select').focus();
 };
 function showTotal(){
@@ -1434,6 +1463,11 @@ function showTotal(){
  $('breakdown').textContent='ЕГЭ '+egeSum()+' + достижения '+bonus();
  $('scoreHelp').hidden=count===0&&!bonus()||count===3&&slots.length===3;
  $('scoreHelp').textContent=count<3?'Для подбора заполните ещё '+plural(3-count,'предмет','предмета','предметов')+'.':count===3?'Пустые поля не входят в сумму.':'Сумма за все экзамены. Для каждой программы учитываются только нужные предметы.';
+ if(basicGrade!==null&&count===3&&slots.length===4)$('scoreHelp').hidden=true;
+ if(basicGrade!==null&&count<3){
+  $('scoreHelp').hidden=false;
+  $('scoreHelp').textContent=slots.length===3&&count===2?'Нажмите «Добавить предмет» и введите баллы ещё за один ЕГЭ.':'Для подбора укажите ещё '+plural(3-count,'результат','результата','результатов')+' ЕГЭ по 100-балльной шкале.';
+ }
  $('find').textContent=active()?(L.length?'Показать '+units(L.length):'Нет совпадений · Что изменить?'):'Подобрать вузы';
 }
 function renderControls(stored){
@@ -1570,7 +1604,7 @@ function resetCalc(){
 }
 function guide(){
  modal5('Как подобрать вуз',`<ol class="guide">
- <li><b>Введите баллы ЕГЭ</b><p>Нажмите на название предмета, чтобы заменить его. Введите результат от 0 до 100. Сумма появится сразу. Для подбора нужны три результата. Можно добавить другие экзамены и до 10 баллов за достижения.</p></li>
+ <li><b>Введите баллы ЕГЭ</b><p>Нажмите на название предмета, чтобы заменить его. Для подбора нужны три результата по 100-балльной шкале. Для пункта «Математика (база)» выберите оценку от 2 до 5. Она не прибавляется к конкурсным баллам и не заменяет профильный ЕГЭ. Можно добавить другие экзамены и до 10 баллов за достижения.</p></li>
  <li><b>Выберите год и форму оплаты</b><p>«Бюджет» и «Платное» сравниваются отдельно. В фильтрах можно выбрать направления, цену, расположение и источник данных.</p></li>
  <li><b>Посмотрите программы</b><p>Нажмите кнопку под суммой баллов или перейдите в список. Число на карте означает группу вузов. Нажмите на неё, чтобы приблизить карту. Чем крупнее одиночная метка, тем больше у вуза программ в подборке. Нажмите на неё, чтобы увидеть расчёт по каждой программе.</p></li>
  <li><b>Проверьте источник</b><p>Под баллом выберите «Источник» или «Оценка». Откроется пояснение и, если публикация есть, ссылка. Число со знаком ≈ является ориентировочным.</p></li>
@@ -1598,7 +1632,7 @@ function aboutProject(){
 }
 function shareResults(){
  const url='https://flexmap-ege.github.io/'+stateHash();
- modal5('Поделиться подборкой',`<p>В ссылке будут ваши баллы, достижения, направления и основные фильтры. Избранное и сравнение останутся в этом браузере.</p><input id="shareUrl" aria-label="Ссылка на подборку" readonly><p class="sub" id="shareNote"></p><button id="copyLink" class="primary"><svg class="icon link" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-link"/></svg>Скопировать ссылку</button>`);
+ modal5('Поделиться подборкой',`<p>В ссылке будут ваши баллы${basicGrade?', оценка по базовой математике':''}, достижения, направления и основные фильтры. Избранное и сравнение останутся в этом браузере.</p><input id="shareUrl" aria-label="Ссылка на подборку" readonly><p class="sub" id="shareNote"></p><button id="copyLink" class="primary"><svg class="icon link" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-link"/></svg>Скопировать ссылку</button>`);
  $('shareNote').textContent=location.protocol==='file:'?'Для открытия локальной ссылки понадобится тот же путь к файлу. Для другого устройства используйте размещённый на сайте вариант или отчёт PDF.':'Получатель увидит баллы, если у него есть доступ к сайту. Для отправки без доступа сохраните отчёт PDF.';
  $('shareUrl').value=url;$('shareUrl').onclick=()=>$('shareUrl').select();
  $('copyLink').onclick=async()=>{
@@ -1892,7 +1926,7 @@ function start(){
  $('guide').onclick=guide;$('method').onclick=showMethod;$('about').onclick=aboutProject;
  $('share').onclick=shareOffline;
  $('reset').onclick=()=>{
-  if(!Object.keys(have).length&&!bonus()&&!sel.size&&!query&&!onlyFav5&&$('filterCount').hidden){resetCalc();return}
+  if(basicGrade===null&&!Object.keys(have).length&&!bonus()&&!sel.size&&!query&&!onlyFav5&&$('filterCount').hidden){resetCalc();return}
   modal5('Сбросить подбор?',`<p>Баллы, достижения и фильтры будут очищены. Избранное и сравнение сохранятся.</p><div class="reportOptions5"><button id="cancelReset" class="small5">Отмена</button><button id="confirmReset" class="modal5btn">Сбросить</button></div>`);
   $('cancelReset').onclick=()=>$('modal5').close();$('confirmReset').onclick=()=>{$('modal5').close();resetCalc()};
  };
@@ -1902,13 +1936,13 @@ function start(){
   toast('90 + 85 + 80 = 255 баллов ЕГЭ');
  }
  $('example').onclick=()=>{
-  if(!Object.keys(have).length&&!bonus()&&!sel.size&&!query)return loadExample();
+  if(basicGrade===null&&!Object.keys(have).length&&!bonus()&&!sel.size&&!query)return loadExample();
   modal5('Заполнить пример?',`<p>Текущие баллы и фильтры заменятся примером с тремя экзаменами. Избранное и сравнение сохранятся.</p><div class="reportOptions5"><button id="cancelExample" class="small5">Отмена</button><button id="loadExample" class="modal5btn">Заполнить</button></div>`);
   $('cancelExample').onclick=()=>$('modal5').close();$('loadExample').onclick=()=>{$('modal5').close();loadExample()};
  };
  $('find').onclick=()=>{
   if(!active()){
-   $('scoreHelp').hidden=false;const empty=$('subj').querySelector('input:placeholder-shown');if(empty)empty.focus();return
+   $('scoreHelp').hidden=false;const empty=$('subj').querySelector('input:placeholder-shown');if(empty)empty.focus();else if(basicGrade!==null)$('addSubject').click();return
   }
   setView(true,true);
  };
